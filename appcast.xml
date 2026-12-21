@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>SpaceTag</title>
+    <link>https://github.com/ddxiii/spacetag-updates</link>
+    <description>Mises à jour de SpaceTag</description>
+    <language>fr</language>
+    <item>
+      <title>SpaceTag 0.8.0</title>
+      <pubDate>Mon, 21 Dec 2026 10:55:24 GMT</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Dock latéral (inspiré de la barre latérale de Contexts).&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Panneau fin sur le bord de l&amp;#x27;écran (droite par défaut, gauche au choix) listant les fenêtres groupées par bureau, dans l&amp;#x27;ordre de Mission Control et avec les noms SpaceTag, puis « Plein écran » et « Réduites ». Bureau courant marqué d&amp;#x27;un point, fenêtre active surlignée. Clic pour y aller (même activation que le switcher de fenêtres).&lt;/li&gt;
+&lt;li&gt;Apparition : pointeur contre le bord de l&amp;#x27;écran (180 ms, aucun bouton enfoncé), raccourci ⌃⌥D par défaut, ou « Toujours visible ». Disparition quand le pointeur s&amp;#x27;éloigne (300 ms), après un clic, ou au raccourci.&lt;/li&gt;
+&lt;li&gt;Rafraîchissement seulement quand le dock est visible : à chaque changement de bureau ou d&amp;#x27;app active, et toutes les 2 s (Accessibilité en arrière-plan).&lt;/li&gt;
+&lt;li&gt;Suivi du pointeur par moniteur d&amp;#x27;événements souris (aucune bande invisible qui bloquerait les clics au bord de l&amp;#x27;écran, aucune autorisation supplémentaire).&lt;/li&gt;
+&lt;li&gt;Réglages › Dock latéral (activation, côté, toujours visible, raccourci) et interrupteur dans le panneau de la barre de menus.&lt;/li&gt;
+&lt;li&gt;Mises à jour automatiques avec Sparkle 2.11 (paquet SPM) : contrôle quotidien de l&amp;#x27;appcast public `https://raw.githubusercontent.com/ddxiii/spacetag-updates/main/appcast.xml`, archives signées EdDSA (clé publique dans `Config/SpaceTag-Info.plist`, clé privée dans le trousseau du Mac mini, compte « spacetag », et en secret `SPARKLE_ED_PRIVATE_KEY`). Bouton « Mises à jour… » dans le panneau de la barre de menus, section « Mises à jour » dans les Réglages.&lt;/li&gt;
+&lt;li&gt;Workflow Release : publie aussi le zip notarisé dans le dépôt public `ddxiii/spacetag-updates` et y met à jour `appcast.xml` (secret `UPDATES_REPO_TOKEN`).&lt;/li&gt;
+&lt;li&gt;Les mises à jour automatiques fonctionnent à partir de la 0.8.0 : la 0.7.0 ne contient pas Sparkle et doit être remplacée à la main une fois.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 41. App signée Developer ID et notarisée par Apple : décompresser, glisser SpaceTag dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/spacetag-updates/releases/download/v0.8.0-b41/SpaceTag-0.8.0-b41.zip" length="3235284" type="application/octet-stream" sparkle:edSignature="iP4sKJqq3LjvqAJK6K+FDU7U0dEhyM2OIxy7rl5YaEoOa5C8owqW2UX+BdOt1G8Vrt03rTRj2hhKPjfeRc3TCw==" />
+    </item>
+  </channel>
+</rss>
