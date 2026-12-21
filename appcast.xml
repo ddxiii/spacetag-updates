@@ -6,6 +6,21 @@
     <description>Mises à jour de SpaceTag</description>
     <language>fr</language>
     <item>
+      <title>SpaceTag 0.9.1</title>
+      <pubDate>Mon, 21 Dec 2026 20:28:02 GMT</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Dock latéral plus réactif.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Clic sur une fenêtre d&amp;#x27;un autre bureau : le raccourci Mission Control part après 30 ms au lieu de 350 ms (le dock disparaît sans fondu, contrairement aux switchers qui gardent 350 ms).&lt;/li&gt;
+&lt;li&gt;Mise au premier plan dès que la fenêtre apparaît : vérification toutes les 16 ms au lieu de 50 ms, puis 30 ms de stabilisation au lieu de 120 ms (dock et switchers).&lt;/li&gt;
+&lt;li&gt;Le dock compact ne se replie plus quand la souris dépasse vers le bord de l&amp;#x27;écran (ou un peu au-dessus/au-dessous) : la zone de survol va jusqu&amp;#x27;au bord.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 44. App signée Developer ID et notarisée par Apple : décompresser, glisser SpaceTag dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/spacetag-updates/releases/download/v0.9.1-b44/SpaceTag-0.9.1-b44.zip" length="3270973" type="application/octet-stream" sparkle:edSignature="zTuhzXPAG6e1+qGK6JsmPSGmyaL/jNUsl9RBfr7h843YqPQBVaZnoUK/x9LgsinYEacu+JYx7ehUGkNPrnkpCw==" />
+    </item>
+    <item>
       <title>SpaceTag 0.9.0</title>
       <pubDate>Mon, 21 Dec 2026 14:46:34 GMT</pubDate>
       <sparkle:version>43</sparkle:version>
