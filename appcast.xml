@@ -6,6 +6,22 @@
     <description>Mises à jour de SpaceTag</description>
     <language>fr</language>
     <item>
+      <title>SpaceTag 0.9.0</title>
+      <pubDate>Mon, 21 Dec 2026 14:46:34 GMT</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Dock latéral plus discret, comme Contexts.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Le dock prend la hauteur de sa liste (centré verticalement sur le bord) au lieu de toute la hauteur de l&amp;#x27;écran ; défilement seulement si la liste dépasse l&amp;#x27;écran.&lt;/li&gt;
+&lt;li&gt;Mode compact (par défaut) : icônes seules sur une bande de 44 pt, un trait par bureau (bleu pour le bureau courant). Les titres apparaissent quand la souris passe sur le dock, et disparaissent quand elle en sort.&lt;/li&gt;
+&lt;li&gt;Hauteur identique dans les deux modes, pour que le dock ne saute pas en s&amp;#x27;élargissant.&lt;/li&gt;
+&lt;li&gt;Réglages › Dock latéral › « Compact : icônes seules, noms au survol » pour revenir au dock large permanent.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 43. App signée Developer ID et notarisée par Apple : décompresser, glisser SpaceTag dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/spacetag-updates/releases/download/v0.9.0-b43/SpaceTag-0.9.0-b43.zip" length="3268824" type="application/octet-stream" sparkle:edSignature="eXFNi5aNzaNReW954KxhQbB0Xt5RFOkGG8NPK2zDIYPMKY2L/a8VqiWO78TbHVDfI+3V7BJYPfVixcdZGJ0MAw==" />
+    </item>
+    <item>
       <title>SpaceTag 0.8.1</title>
       <pubDate>Mon, 21 Dec 2026 11:16:21 GMT</pubDate>
       <sparkle:version>42</sparkle:version>
