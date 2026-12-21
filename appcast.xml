@@ -6,6 +6,23 @@
     <description>Mises à jour de SpaceTag</description>
     <language>fr</language>
     <item>
+      <title>SpaceTag 0.8.1</title>
+      <pubDate>Mon, 21 Dec 2026 11:16:21 GMT</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.5</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Autorisation expliquée avant l&amp;#x27;avertissement de macOS.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Nouvelle fenêtre « Autoriser SpaceTag » : à quoi sert l&amp;#x27;accès, ce que SpaceTag en fait (liste, titres et position des fenêtres, premier plan, raccourci Mission Control), ce qu&amp;#x27;il ne fait jamais (messages, e-mails, fichiers, frappe, envoi sur Internet hors mises à jour), et pourquoi l&amp;#x27;avertissement rouge de macOS est normal. Étapes adaptées à la version de macOS, confirmation en direct dès que l&amp;#x27;accès est donné.&lt;/li&gt;
+&lt;li&gt;Depuis macOS 27, l&amp;#x27;accès ne se donne plus dans « Accessibilité » (réservée aux outils d&amp;#x27;accessibilité) mais dans « Ignorer les protections du système et des apps » : textes, alerte et bouton des Réglages mis à jour (`ControlPermission`).&lt;/li&gt;
+&lt;li&gt;Fenêtre affichée au lancement si un switcher ou le dock est actif sans l&amp;#x27;accès, et quand on utilise un raccourci ou un clic du dock sans l&amp;#x27;accès (au lieu de ne rien faire).&lt;/li&gt;
+&lt;li&gt;« Utiliser sans (étiquettes seulement) » : coupe switchers et dock, les étiquettes de bureau restent.&lt;/li&gt;
+&lt;li&gt;Remplace l&amp;#x27;alerte « Autorisation Accessibilité requise ».&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Build 42. App signée Developer ID et notarisée par Apple : décompresser, glisser SpaceTag dans Applications, lancer.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/ddxiii/spacetag-updates/releases/download/v0.8.1-b42/SpaceTag-0.8.1-b42.zip" length="3262321" type="application/octet-stream" sparkle:edSignature="4W5xK6BxEhiqbMTDLpHYZx9iRNaK5S0jFN+r8lQsmBLOoNZYoiBkyRz3a/tRxCiPE+yeCoxUZSRQkQaqTePFAA==" />
+    </item>
+    <item>
       <title>SpaceTag 0.8.0</title>
       <pubDate>Mon, 21 Dec 2026 10:55:24 GMT</pubDate>
       <sparkle:version>41</sparkle:version>
